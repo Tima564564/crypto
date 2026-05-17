@@ -1,0 +1,18 @@
+{
+  "name": "crypto-alert-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for crypto price alerts",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "axios": "latest",
+    "dotenv": "latest",
+    "telegraf": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
